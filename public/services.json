@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/ZzBTm2sn/C7-HEADER-Desktop-1550px-web.webp",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co.com/jZhx0xRx/Before-and-After-Pics-Trim-the-Pads-Prevent-Snow-and-Ice-Balls-in-Your-Dogs-Feet-with-TLC-Dog-Groomi.webp",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Pet Winter Wellness Check",
+    "providerName": "Healthy Paws Clinic",
+    "providerEmail": "contact@healthypaws.com",
+    "price": 40,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Comprehensive health check to ensure your pet stays healthy during winter months.",
+    "image": "https://i.ibb.co.com/bfj4xSZ/pexels-laura-stanley-1721222-1080x675-jpg.webp",
+    "category": "Health"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Heated Pet Bed Installation",
+    "providerName": "WarmPets Co.",
+    "providerEmail": "support@warmpets.com",
+    "price": 50,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Installation of heated and insulated beds to keep pets cozy during freezing nights.",
+    "image": "https://i.ibb.co.com/xKK58PYd/31p-Pqz-CMLML-AC-SY1000.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Winter Nutrition Planning",
+    "providerName": "NutriPets",
+    "providerEmail": "info@nutripets.com",
+    "price": 35,
+    "rating": 4.6,
+    "slotsAvailable": 6,
+    "description": "Customized winter diet plans to maintain your pet’s energy and warmth.",
+    "image": "https://i.ibb.co.com/KpZ85jHw/Destination-1-900x600-2-900x600-1-900x600-1-900x600.jpg",
+    "category": "Nutrition"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Cold Weather Outdoor Training",
+    "providerName": "Active Paws Training",
+    "providerEmail": "train@activepaws.com",
+    "price": 45,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Guided outdoor exercises and safety tips to keep pets active and warm in winter.",
+    "image": "https://i.ibb.co.com/m5BrbJQH/images.jpg",
+    "category": "Training"
+  }
+]

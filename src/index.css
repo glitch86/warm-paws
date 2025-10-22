@@ -6,6 +6,15 @@
 @plugin "daisyui/theme" {
   name: "light";
   default: true;
-  --color-primary: blue;
+  --color-primary: #d4a373;
   --color-secondary: teal;
+  --color-base-100: #e9edc9;
+}
+
+body {
+  background-color: #eef0e5;
+}
+
+a.active {
+  @apply underline
 }

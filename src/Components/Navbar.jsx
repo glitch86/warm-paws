@@ -1,5 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router";
+import paw from '../assets/pngwing.com.png';
 
 const Navbar = () => {
 
@@ -14,7 +15,7 @@ const Navbar = () => {
       <div className="navbar  container mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
-            <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+            <div tabIndex={0} role="button" className="btn p-2 btn-ghost lg:hidden">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-5 w-5"
@@ -38,7 +39,10 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl">daisyUI</a>
+          <NavLink to='/'>
+            <img className="h-10 mx-auto" src={paw} alt="" />
+            <span>Warm<span className="text-pink-600">Paws</span></span>
+          </NavLink>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
@@ -46,7 +50,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn">Button</a>
+          <NavLink to="/login" className="btn btn-primary text-black">Login</NavLink>
         </div>
       </div>
     </div>
