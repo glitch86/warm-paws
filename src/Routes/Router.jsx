@@ -6,6 +6,7 @@ import Profile from "../Pages/Profile";
 import ErrorPage from "../Pages/ErrorPage";
 import LoginPage from "../Pages/LoginPage";
 import SignPage from "../Pages/SignPage";
+import PrivateRoute from "../Private/PrivateRoute";
 
 export const router = createBrowserRouter([
   {
@@ -19,7 +20,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/services",
-        element: <ServicePage></ServicePage>,
+        element: (
+          <PrivateRoute>
+            <ServicePage></ServicePage>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/profile",

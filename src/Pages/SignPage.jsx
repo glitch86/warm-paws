@@ -2,7 +2,7 @@ import React from "react";
 
 const SignPage = () => {
   return (
-    <div className="flex justify-around items-center mt-28">
+    <div className="flex flex-col md:flex-row gap-10 justify-around items-center mt-28">
       <div>
         <h1 className="text-7xl font-semibold">Welcome Back</h1>
         <p>Let's get you logged in</p>

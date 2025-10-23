@@ -1,9 +1,36 @@
-import React from "react";
-import { Link } from "react-router";
+import React, { useContext } from "react";
+import { Link, useLocation, useNavigate } from "react-router";
+import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
+import { auth } from "../FIrebase/sdk";
+import { AuthContext } from "../Context/AuthContext";
+import { toast } from "react-toastify";
+
+const googleProvider = new GoogleAuthProvider()
 
 const LoginPage = () => {
+
+  const {user, setUser} = useContext(AuthContext)
+  console.log(user)
+
+  const location = useLocation();
+  const from = location.state || "/"
+  const navigate = useNavigate();
+
+
+
+  const handleGoogleSignin = () => {
+    signInWithPopup(auth, googleProvider)
+    .then((res) => {
+      setUser(res.user)
+      navigate(from)
+      toast.success("Login Successful.")
+    })
+    .catch(err => console.log(err))
+  }
+
+
   return (
-    <div className="flex justify-around items-center mt-28">
+    <div className="flex flex-col md:flex-row gap-10 justify-around items-center mt-20">
       <div>
         <h1 className="text-7xl font-semibold">Welcome Back</h1>
         <p>Let's get you logged in</p>
@@ -18,11 +45,11 @@ const LoginPage = () => {
         <span className="hover:underline cursor-pointer">Forget Password</span>
 
         <button className="btn btn-neutral mt-4">Login</button>
-
+        <div className="divider">OR</div>
         <button
           type="button"
-          //   onClick={handleGoogleSignin}
-          className="flex items-center justify-center gap-3 bg-white text-gray-800 px-5 py-2 rounded-lg w-full font-semibold hover:bg-gray-100 transition-colors cursor-pointer my-5"
+            onClick={handleGoogleSignin}
+          className="flex items-center justify-center gap-3 bg-white text-gray-800 px-5 py-2 rounded-lg w-full font-semibold hover:bg-gray-100 transition-colors cursor-pointer my-2"
         >
           <img
             src="https://www.svgrepo.com/show/475656/google-color.svg"
@@ -30,20 +57,6 @@ const LoginPage = () => {
             className="w-5 h-5"
           />
           Continue with Google
-        </button>
-
-        {/* Github Signin */}
-        <button
-          type="button"
-          //   onClick={handleGithubSignin}
-          className="flex items-center justify-center gap-3 bg-white text-gray-800 px-5 py-2 rounded-lg w-full font-semibold hover:bg-gray-100 transition-colors cursor-pointer"
-        >
-          <img
-            src="https://img.icons8.com/fluency/48/github.png"
-            alt="github"
-            className="w-5 h-5"
-          />
-          Continue with Github
         </button>
         <p className="text-center text-sm text-black mt-3">
           Don't have an account?{" "}
