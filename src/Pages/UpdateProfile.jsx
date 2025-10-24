@@ -2,7 +2,7 @@ import React, { useContext, useState } from "react";
 import { AuthContext } from "../Context/AuthContext";
 import { toast } from "react-hot-toast";
 import { updateProfile } from "firebase/auth";
-import { auth } from "../FIrebase/sdk";
+import { auth } from "./FIrebase/sdk";
 
 const UpdateProfile = () => {
   const [displayName, setDisplayName] = useState("");
@@ -12,7 +12,7 @@ const UpdateProfile = () => {
   const handleUpdate = (e) => {
     e.preventDefault();
 
-    if (!user) {
+    if (!user) {  
       return toast.error("Log In to update your profile.");
     }
 

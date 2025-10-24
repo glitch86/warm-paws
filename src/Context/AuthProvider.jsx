@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { AuthContext } from "./AuthContext";
 import { onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
-import { auth } from "../FIrebase/sdk";
 import { GoogleAuthProvider } from "firebase/auth";
+import { auth } from "../Pages/FIrebase/sdk";
 
 const googleProvider = new GoogleAuthProvider();
 

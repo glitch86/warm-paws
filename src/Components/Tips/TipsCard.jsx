@@ -5,7 +5,7 @@ const TipsCard = ({ data }) => {
   const {tipTitle, category, description, recommendation} = data;
   return (
     <div>
-      <div className="card w-96 bg-base-100 card-md shadow-sm">
+      <div className="card lg:w-96 bg-base-100 card-md shadow-sm">
         <div className="card-body text-left">
           <h2 className="card-title">{tipTitle}</h2>
           <p><span className="font-semibold underline">Description:</span> <br />

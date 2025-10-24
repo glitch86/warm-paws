@@ -8,6 +8,7 @@ import LoginPage from "../Pages/LoginPage";
 import SignPage from "../Pages/SignPage";
 import PrivateRoute from "../Private/PrivateRoute";
 import UpdateProfile from "../Pages/UpdateProfile";
+import ForgetPass from "../Pages/ForgetPass";
 
 export const router = createBrowserRouter([
   {
@@ -48,6 +49,14 @@ export const router = createBrowserRouter([
         element: (
           <PrivateRoute>
             <UpdateProfile></UpdateProfile>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/reset",
+        element: (
+          <PrivateRoute>
+            <ForgetPass></ForgetPass>
           </PrivateRoute>
         ),
       },

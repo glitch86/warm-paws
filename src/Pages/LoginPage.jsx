@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../Context/AuthContext";
 import { toast } from "react-hot-toast";
 import { signInWithEmailAndPassword } from "firebase/auth";
-import { auth } from "../FIrebase/sdk";
+import { auth } from "./FIrebase/sdk";
 import { FaEye } from "react-icons/fa";
 import { IoEyeOff } from "react-icons/io5";
 
@@ -68,7 +68,7 @@ const LoginPage = () => {
         <div className="relative">
           <label className="label">Password</label>
           <input
-            type={showPass? 'text': 'password'}
+            type={showPass ? "text" : "password"}
             className="input"
             name="password"
             placeholder="Password"
@@ -81,7 +81,9 @@ const LoginPage = () => {
           </span>
         </div>
 
-        <span className="hover:underline cursor-pointer">Forget Password</span>
+        <span className="hover:underline cursor-pointer">
+          <Link to="/reset">Forget Password</Link>{" "}
+        </span>
 
         <button className="btn btn-neutral mt-4">Login</button>
         <div className="divider">OR</div>

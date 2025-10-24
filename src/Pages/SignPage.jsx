@@ -4,8 +4,8 @@ import { IoEyeOff } from "react-icons/io5";
 import { useLocation, useNavigate } from "react-router";
 import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
 import { toast } from "react-hot-toast";
-import { auth } from "../FIrebase/sdk";
 import { AuthContext } from "../Context/AuthContext";
+import { auth } from "./FIrebase/sdk";
 
 const SignPage = () => {
   const [showPass, setShowPass] = useState(false);
