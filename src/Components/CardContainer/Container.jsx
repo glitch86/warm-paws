@@ -3,11 +3,8 @@ import useData from "../../Hooks/useData";
 import Cards from "./Cards";
 
 const Container = () => {
-  const services = useData();
+  const services = useData('/services.json');
   const { datas } = services;
-
-  console.log(datas);
-
   return (
     <div className="text-center my-13">
       <h2 className="text-2xl font-semibold my-5">Popular Winter Care Services</h2>

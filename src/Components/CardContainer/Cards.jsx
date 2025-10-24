@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router";
 
 const Cards = ({ data }) => {
   const { serviceName, image, rating, price } = data;
@@ -24,7 +25,9 @@ const Cards = ({ data }) => {
           </div>
         </div>
         <div className="card-actions">
-          <button className="btn btn-primary">View Details</button>
+          <button className="btn btn-primary">
+            <Link to="/services">View Details</Link>
+          </button>
         </div>
       </div>
     </div>

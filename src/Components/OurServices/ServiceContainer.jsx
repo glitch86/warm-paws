@@ -3,7 +3,7 @@ import ServiceCards from "./ServiceCards";
 import useData from "../../Hooks/useData";
 
 const ServiceContainer = () => {
-  const { datas } = useData();
+  const { datas } = useData('/services.json');
 
   return (
     <div className="text-center">

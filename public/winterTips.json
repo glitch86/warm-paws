@@ -1,0 +1,58 @@
+[
+  {
+    "tipId": 1,
+    "tipTitle": "Keep Your Pet Warm Indoors",
+    "category": "Temperature Care",
+    "description": "Ensure your pet has a warm, cozy space during cold weather.",
+    "recommendation": "Provide a soft blanket or heated pet bed away from drafts or cold floors."
+  },
+  {
+    "tipId": 2,
+    "tipTitle": "Limit Outdoor Time",
+    "category": "Outdoor Safety",
+    "description": "Pets can get frostbite or hypothermia if outside for too long.",
+    "recommendation": "Keep walks short and always dry their paws afterward."
+  },
+  {
+    "tipId": 3,
+    "tipTitle": "Watch for Antifreeze Spills",
+    "category": "Health Hazard",
+    "description": "Antifreeze is toxic and has a sweet taste that may attract pets.",
+    "recommendation": "Clean up spills immediately and store antifreeze securely."
+  },
+  {
+    "tipId": 4,
+    "tipTitle": "Use Pet-Safe Paw Balm",
+    "category": "Paw Care",
+    "description": "Cold surfaces and road salt can damage paw pads.",
+    "recommendation": "Apply pet-safe balm before walks and clean paws afterward."
+  },
+  {
+    "tipId": 5,
+    "tipTitle": "Adjust Feeding Amounts",
+    "category": "Nutrition",
+    "description": "Pets may need more calories to stay warm during winter.",
+    "recommendation": "Consult your vet about adjusting your pet’s diet seasonally."
+  },
+  {
+    "tipId": 6,
+    "tipTitle": "Keep Hydration in Check",
+    "category": "Health",
+    "description": "Cold weather can make pets drink less water.",
+    "recommendation": "Ensure water bowls don’t freeze and refresh them regularly."
+  },
+  {
+    "tipId": 7,
+    "tipTitle": "Avoid Over-Bathing",
+    "category": "Skin Care",
+    "description": "Winter air can dry out your pet’s skin and coat.",
+    "recommendation": "Reduce baths and use moisturizing pet shampoo when necessary."
+  },
+  {
+    "tipId": 8,
+    "tipTitle": "Check Car Engines for Cats",
+    "category": "Safety",
+    "description": "Cats sometimes crawl into warm car engines for heat.",
+    "recommendation": "Tap the hood before starting your car to scare them away."
+  }
+]
