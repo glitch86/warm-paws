@@ -40,9 +40,10 @@ const SignPage = () => {
             navigate(from);
             toast.success("Login Successful.");
           })
-          .catch((error) => console.log(error));
+          .catch((err) => toast.error(err));
       })
-      .catch((error) => console.log(error));
+      .catch((err) => toast.error(err.message));
+
 
     e.target.reset();
   };
@@ -60,17 +61,17 @@ const SignPage = () => {
   return (
     <div className="flex flex-col md:flex-row gap-10 justify-around items-center mt-28">
       <div>
-        <h1 className="text-7xl font-semibold">Welcome Back</h1>
+        <h1 className="text-7xl font-semibold">Join Us</h1>
         <p>Let's get you Signned Up</p>
       </div>
       <form
         onSubmit={handleSignUp}
         className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
       >
-        <label className="label">Email</label>
+        <label className="label">Name</label>
         <input type="text" className="input" name="name" placeholder="Name" />
 
-        <label className="label">Email</label>
+        <label className="label">Profile URL</label>
         <input
           type="url"
           className="input"

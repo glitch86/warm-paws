@@ -7,6 +7,7 @@ import ErrorPage from "../Pages/ErrorPage";
 import LoginPage from "../Pages/LoginPage";
 import SignPage from "../Pages/SignPage";
 import PrivateRoute from "../Private/PrivateRoute";
+import UpdateProfile from "../Pages/UpdateProfile";
 
 export const router = createBrowserRouter([
   {
@@ -28,7 +29,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/profile",
-        element: <Profile></Profile>,
+        element: (
+          <PrivateRoute>
+            <Profile></Profile>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/login",
@@ -37,6 +42,14 @@ export const router = createBrowserRouter([
       {
         path: "/signup",
         element: <SignPage></SignPage>,
+      },
+      {
+        path: "/update",
+        element: (
+          <PrivateRoute>
+            <UpdateProfile></UpdateProfile>
+          </PrivateRoute>
+        ),
       },
     ],
   },

@@ -1,5 +1,6 @@
 import React, { useContext } from "react";
 import { AuthContext } from "../Context/AuthContext";
+import { Link } from "react-router";
 
 const Profile = () => {
   const { user } = useContext(AuthContext);
@@ -13,7 +14,7 @@ const Profile = () => {
         <div>
           <p>{user?.displayName}</p>
           <p className="text-gray-400 mb-4">{user?.email}</p>
-          <button className="btn btn-primary text-white">Update Profile</button>
+          <button className="btn btn-primary text-white"><Link to='/update'>Update Profile</Link> </button>
         </div>
       </div>
     </div>

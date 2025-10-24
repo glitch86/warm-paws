@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import { Link, NavLink } from "react-router";
 import paw from "../assets/pngwing.com.png";
 import { AuthContext } from "../Context/AuthContext";
-import { toast } from "react-toastify";
+import { toast } from "react-hot-toast";
 
 const Navbar = () => {
   const { user, setUser, signoutUser, loading } = useContext(AuthContext);
