@@ -1,8 +1,17 @@
 import React from "react";
 
-const Vets = ({data}) => {
+const Vets = ({ data }) => {
   // console.log(data)
-  const {name, specialty, experience, clinicName, email, phone, photoURL, about} = data;
+  const {
+    name,
+    specialty,
+    experience,
+    clinicName,
+    email,
+    phone,
+    photoURL,
+    about,
+  } = data;
   return (
     <div className="card md:card-side  bg-base-100 shadow-sm my-6">
       <figure>
@@ -12,15 +21,31 @@ const Vets = ({data}) => {
           alt="Movie"
         />
       </figure>
-      <div className="card-body text-left">
+      <div className="card-body text-left ">
         <h2 className="card-title">{name}</h2>
         <p>{about}</p>
-        <p><span className="font-semibold">Speciality:</span>{specialty}</p>
-        <p><span className="font-semibold">Experience:</span>{experience}</p>
-        <p><span className="font-semibold">ClinicName:</span>{clinicName}</p>
-        <p><span className="font-semibold">Phone:</span>{phone}</p>
-        <p><span className="font-semibold">Email:</span>{email}</p>
-
+        <div className="text-wrap">
+          <p>
+            <span className="font-semibold">Speciality:</span>
+            {specialty}
+          </p>
+          <p>
+            <span className="font-semibold">Experience:</span>
+            {experience}
+          </p>
+          <p>
+            <span className="font-semibold">ClinicName:</span>
+            {clinicName}
+          </p>
+          <p>
+            <span className="font-semibold">Phone:</span>
+            {phone}
+          </p>
+          <p>
+            <span className="font-semibold">Email:</span>
+            {email}
+          </p>
+        </div>
       </div>
     </div>
   );
