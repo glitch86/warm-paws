@@ -90,6 +90,7 @@ const Navbar = () => {
                       className="h-10 w-10 rounded-full mx-auto"
                       alt=""
                     />
+                    {console.log(user.photoURL)}
                   </div>
 
                   <div>

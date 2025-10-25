@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react";
 import { FaEye } from "react-icons/fa";
 import { IoEyeOff } from "react-icons/io5";
-import { useLocation, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
 import { toast } from "react-hot-toast";
 import { AuthContext } from "../Context/AuthContext";
@@ -43,7 +43,6 @@ const SignPage = () => {
           .catch((err) => toast.error(err));
       })
       .catch((err) => toast.error(err.message));
-
 
     e.target.reset();
   };
@@ -105,6 +104,16 @@ const SignPage = () => {
         {/* <span className="hover:underline cursor-pointer">Forget Password</span> */}
 
         <button className="btn btn-neutral mt-4">Sign Up</button>
+
+        <p className="text-center text-sm text-black mt-3">
+          Already have an account?{" "}
+          <Link
+            to="/login"
+            className="text-black hover:text-white hover:bg-black  underline"
+          >
+            Login
+          </Link>
+        </p>
         <div className="divider">OR</div>
         <button
           type="button"

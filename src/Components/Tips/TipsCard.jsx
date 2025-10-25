@@ -1,7 +1,7 @@
 import React from "react";
 
 const TipsCard = ({ data }) => {
-  console.log(data);
+  // console.log(data);
   const {tipTitle, category, description, recommendation} = data;
   return (
     <div>

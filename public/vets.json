@@ -1,0 +1,57 @@
+[
+  {
+    "vetId": 1,
+    "name": "Dr. Emily Carter",
+    "specialty": "Canine Orthopedics",
+    "experience": "12 years",
+    "clinicName": "PawPerfect Animal Clinic",
+    "email": "emily.carter@pawperfect.com",
+    "phone": "+1 555-839-1204",
+    "photoURL": "https://i.ibb.co.com/gFMRw3Pd/vet-dog-cat-puppy-kitten-doctor-examining-veterinarian-animal-clinic-pet-check-up-vaccination-health.webp",
+    "about": "Dr. Carter specializes in bone and joint treatments for dogs, ensuring mobility and long-term wellness."
+  },
+  {
+    "vetId": 2,
+    "name": "Dr. Rajesh Nair",
+    "specialty": "Exotic Pet Care",
+    "experience": "9 years",
+    "clinicName": "Happy Tails Veterinary Center",
+    "email": "rajesh.nair@happytails.com",
+    "phone": "+1 555-490-8723",
+    "photoURL": "https://i.ibb.co.com/bMqT2G2X/veterinary-clinic-female-doctor-portrait-at-the-animal-hospital-holding-cute-sick-cat-free-photo.jpg",
+    "about": "Dr. Nair has extensive experience treating exotic pets like parrots, reptiles, and rabbits with gentle precision."
+  },
+  {
+    "vetId": 3,
+    "name": "Dr. Sarah Mitchell",
+    "specialty": "Feline Internal Medicine",
+    "experience": "15 years",
+    "clinicName": "Whisker Wellness Hospital",
+    "email": "sarah.mitchell@whiskerwellness.com",
+    "phone": "+1 555-321-7754",
+    "photoURL": "https://i.ibb.co.com/cKxjdzSV/merlin-188069811-8d009091-065d-4734-ad55-a6539d41ed0a-article-Large.webp",
+    "about": "Dr. Mitchell focuses on internal diseases and preventive care for cats, helping them live longer, healthier lives."
+  },
+  {
+    "vetId": 4,
+    "name": "Dr. Benjamin Flores",
+    "specialty": "Pet Nutrition & Weight Management",
+    "experience": "10 years",
+    "clinicName": "Healthy Paws Veterinary Hub",
+    "email": "benjamin.flores@healthypaws.com",
+    "phone": "+1 555-209-6543",
+    "photoURL": "https://i.ibb.co.com/k2zTms2H/images-1.jpg",
+    "about": "Dr. Flores designs personalized diet plans for pets to prevent obesity and improve overall vitality."
+  },
+  {
+    "vetId": 5,
+    "name": "Dr. Hannah Lee",
+    "specialty": "Emergency & Critical Care",
+    "experience": "8 years",
+    "clinicName": "PetGuard Emergency Clinic",
+    "email": "hannah.lee@petguard.com",
+    "phone": "+1 555-700-1982",
+    "photoURL": "https://i.ibb.co.com/Jj1CMPn2/happy-male-vet-doctor-uniform-600nw-2485692303.webp",
+    "about": "Dr. Lee provides 24/7 emergency care for injured or critically ill pets with compassion and precision."
+  }
+]
